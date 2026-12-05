@@ -1,72 +1,70 @@
-# Nur Al-Bayan (نور البيان) — Personal AI Quran Tutor
+# Nur Al-Bayan (نور البيان) — Culturally Adaptive Personal AI Quran Tutor
 
-> **Built for the "A Tutor for Every Learner" Hackathon Track**  
-> An AI-powered, culturally adaptive Quran learning studio combining an illuminated Tazhib manuscript aesthetic, real human Qari recitations, live word-by-word harakah anatomy, and dual-pedagogy AI tutoring.
-
----
-
-## Why Nur Al-Bayan?
-
-Beginners learn Qur'an differently across traditions. A learner raised in South Asia learns through **Noorani Qaida** (*Zabar, Zer, Pesh, Jazm, Tashdeed*) and Urdu/Hindi sound contrasts, while a learner in Arab or classical settings learns **Fathah, Kasrah, Dammah, Sukoon, Shaddah** and anatomical *Makharij al-Huruf*.
-
-**Nur Al-Bayan** bridges both worlds with a **real-time Cultural Pedagogy Switcher** that transforms vowel labels, pronunciation alerts, translations, and AI Tutor explanations across the entire app—while streaming **verified human Qari audio** (never robotic browser TTS for Qur'an recitation).
+> **Homingo Hack Days — LLM Apps Track (`C3: A Tutor for Every Learner`)**  
+> An interactive, Tazhib-inspired AI Quran tutor that adapts to **Indian / South Asian Ustadh** and **Classical Arab Qari** teaching pedagogies—combining real human scholar recitations, interactive diacritic and Tajweed word anatomy, active Hifz recall, contextual AI tutoring, Tadabbur journaling, and measurable before-and-after learning tracking.
 
 ---
 
-## Core Features
+## 1. Why Nur Al-Bayan?
 
-### 1. Dual Cultural Pedagogy Switcher
-- **Indian / South Asian Ustadh Mode (`Noorani Qaida & Urdu-Hindi`)**
-  - Maps Arabic diacritics to **Zabar** (ـَ), **Zer** (ـِ), **Pesh** (ـُ), **Do Zabar / Do Zer / Do Pesh**, **Jazm / Sukoon** (ـْ), **Tashdeed** (ـّ), **Khada Zabar** (ـٰ), **Madd**, **Ghunnah**, and **Qalqalah**.
-  - Highlights common South Asian phonetic traps (e.g., throat-deep **ق** vs. **ك**, heavy **ص** vs. **س**, soft interdental **ث/ذ**, and throat letters **ع، ح، غ، خ**).
-  - Displays Uthmani Arabic alongside **Roman Urdu/Hindi**, **Urdu script** (Jalandhry), and **Sahih International English**.
-- **Classical Arab Qari Mode (`Classical Tajweed & Makharij`)**
-  - Uses **Fathah**, **Kasrah**, **Dammah**, **Tanween**, **Sukoon**, **Shaddah**, **Alif Khanjariyyah**, **Tafkheem/Tarqeeq**, **Idgham**, and **Ikhfa**.
-  - Guides anatomical articulation (*Aqsa/Wasat/Adna al-Halq*, *Al-Lisan*, *Ash-Shafatan*) and exact harakat elongation counts (`2`, `4`, or `6`).
+Generic learning apps treat every learner the same, rely on robotic speech for sacred recitation, and measure busyness rather than real mastery. Beginners across different cultural backgrounds learn Qur'an with completely different terminology and phonetic hurdles:
 
-### 2. Interactive Ayah & Diacritic Study Canvas
-- Browse all **114 Surahs** live from the CORS-enabled **AlQuran.cloud API** (`quran-uthmani,en.sahih,ur.jalandhry`), plus quick-jump pills (*Al-Fatihah, Ayat al-Kursi 2:255, Al-Mulk, Ar-Rahman, Al-Kawthar, Al-Ikhlas, Al-Falaq, An-Nas*).
-- Complete **offline curated fallback dataset** for demo reliability even without internet.
-- **Word Anatomy Drawer:** Click any Arabic word to inspect letter-by-letter diacritic breakdowns, toggleable Tajweed color highlights, and pedagogy-specific *Common Mistake Alerts*.
+- **South Asian / Noorani Qaida learners** think in terms of *Zabar, Zer, Pesh, Jazm, Tashdeed, Khada Zabar*, and Urdu/Hindi letter contrasts.
+- **Classical Arab / Tajweed learners** think in terms of *Fathah, Kasrah, Dammah, Sukoon, Shaddah, Alif Khanjariyyah*, anatomical *Makharij al-Huruf*, and trilateral roots.
 
-### 3. Human Qari Audio Studio & Pronunciation Practice
-- Streams verified human recitations from EveryAyah / Quran.com CDNs:
+**Nur Al-Bayan** adapts its entire interface, word breakdowns, mistake alerts, and AI tutor persona dynamically with one click—while strictly streaming **real human Qari recitations** (zero robotic TTS for Quranic verses).
+
+---
+
+## 2. Core Features (6 Integrated Modules)
+
+### Dual Cultural Pedagogy Switcher (`Indian Ustadh` vs. `Arab Qari`)
+- **Indian / South Asian Ustadh Mode (`Noorani Qaida & Urdu-Hindi`):** Maps vowels to **Zabar** (ـَ), **Zer** (ـِ), **Pesh** (ـُ), **Do Zabar / Do Zer / Do Pesh**, **Jazm / Sukoon** (ـْ), **Tashdeed** (ـّ), **Khada Zabar** (ـٰ), **Madd**, **Ghunnah**, and **Qalqalah**, contrasting tricky Arabic letters against Urdu/Hindi phonetics (*ق vs ك*, *ص vs س*, *ع، ح، غ، خ*).
+- **Classical Arab Qari Mode (`Classical Tajweed & Makharij`):** Uses **Fathah, Kasrah, Dammah, Tanween, Sukoon, Shaddah, Alif Khanjariyyah**, anatomical articulation (*Al-Halq, Al-Lisan, Ash-Shafatan*), *Tafkheem/Tarqeeq*, *Idgham*, *Ikhfa*, and exact `2 / 4 / 6` harakat counts.
+
+### Module A: Interactive Ayah & Diacritic Study Canvas
+- Browse all **114 Surahs** live from **AlQuran.cloud**, with quick-jump pills (*Al-Fatihah, Ayat al-Kursi 2:255, Al-Mulk, Ar-Rahman, Al-Kawthar, Al-Ikhlas, Al-Falaq, An-Nas*) and a bundled offline fallback dataset.
+- Click any Arabic word to open the **Word Anatomy Drawer** with letter-by-letter harakah decomposition, toggleable Tajweed color highlights, and pedagogy-tailored *Common Mistake Alerts*.
+
+### Module B: Human Qari Audio Studio & Real-Time Recitation Practice
+- Streams verified human Qari MP3 recitations:
   - **Shaykh Mahmoud Khalil Al-Husary (Muallim / Slow Teaching)**
   - **Shaykh Mishary Rashid Alafasy**
   - **Qari Abdul Basit Abdul Samad (Murattal)**
-- Includes **1x / 3x / 5x / ∞ Ayah Loop**, **0.75x / 1.0x / 1.25x Speed**, **Auto-Advance**, and an animated playback visualizer.
-- **Arabic Speech Recognition (`ar-SA`)** compares live spoken recitation against normalized Uthmani words and highlights missed words in amber.
+- Includes **1x / 3x / 5x / ∞** memorization loops, **0.75x / 1.0x / 1.25x** speed controls, auto-advance, and a playback visualizer.
+- **Arabic Speech Recognition (`ar-SA`)** compares live spoken recitation against normalized Uthmani text and highlights missed words in amber.
 
-### 4. Hifz Active Recall Studio & Learning Evidence Dashboard
-- Progressive masking (**0%, 25%, 50%, 75%, 100%**) turns hidden words into interactive gold reveal capsules.
+### Module C: Hifz Active Recall Studio & Learning Evidence Dashboard
+- Progressive word masking (**0%, 25%, 50%, 75%, 100%**) with shimmering gold reveal capsules.
 - 3-question Surah mastery quizzes adapted to the active pedagogy mode.
-- Persistent **Pre-Session Baseline vs. Post-Session Mastery Score** dashboard in `localStorage`.
+- **Pre-Session Baseline vs. Post-Session Mastery** tracker persisted locally in `localStorage`.
 
-### 5. Contextual AI Ustadh / Qari (`@google/genai` + Smart Fallback)
-- Powered by `gemini-2.5-flash` via `VITE_GEMINI_API_KEY` or the in-app **API Key Modal**, aware of the active Surah, Ayah, and pedagogy mode.
-- Works immediately without an API key via a built-in deterministic pedagogy analysis engine.
+### Module D: Contextual AI Ustadh / Qari (`gemini-2.5-flash` + Smart Fallback)
+- Grounded in the active Surah, Ayah, and pedagogy mode via `@google/genai`, with one-click contextual prompt chips and a built-in deterministic fallback engine so it works seamlessly even without an API key.
 
-### 6. Tadabbur Journal & Arabic Root Explorer
-- Verse-linked reflection & gratitude journal with guided prompts, tags (*Gratitude, Patience, Tawakkul, Guidance*), search/filtering, **Markdown export**, and **Printable Reflection Cards**.
-- Slide-over **3-Letter Arabic Root Explorer** showing core meanings, Urdu glosses, occurrences, and derivatives.
-
----
-
-## Tech Stack
-
-- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS
-- **Animations & Icons:** Framer Motion, Lucide React
-- **AI Integration:** `@google/genai` (`gemini-2.5-flash`)
-- **Quran Data & Audio:** AlQuran.cloud REST API + EveryAyah / Quran.com MP3 CDNs
-- **Deployment:** Ready for Vercel (`vercel.json` included) or Netlify
+### Module E & F: Tadabbur Reflection Journal & Arabic Root Explorer
+- Verse-linked gratitude & reflection journal with guided prompts, tags (*Gratitude, Patience, Tawakkul, Guidance*), search/filtering, **Markdown export**, and **Printable Reflection Cards**.
+- Slide-over **Arabic Root Explorer** with trilateral roots, Urdu glosses, occurrences, and derivatives, alongside toggleable parallel layers (Uthmani Arabic, Roman Urdu / Transliteration, Urdu Jalandhry, Sahih International English).
 
 ---
 
-## Setup & Installation Steps
+## 3. AI Tools, Models, Libraries & Data Sources
+
+- **LLM Model & SDK:** `gemini-2.5-flash` via `@google/genai` (with offline deterministic Ustadh/Qari fallback in `src/services/aiTutor.ts`).
+- **Frontend Stack:** React 18, TypeScript (`tsc -b`), Vite, Tailwind CSS, Framer Motion, Lucide React.
+- **Browser Web APIs:** HTML5 `<audio>` streaming, `localStorage` persistence, and Web Speech API (`SpeechRecognition`, `ar-SA` locale).
+- **Open Quranic APIs & Audio CDNs:**
+  - **Text & Translations:** [AlQuran.cloud API](https://alquran.cloud/api) (`quran-uthmani`, `en.sahih`, `ur.jalandhry`) + curated offline fallback (`src/data/fallbackSurahs.ts`).
+  - **Human Recitation Audio:** [EveryAyah.com](https://everyayah.com/) / Quran.com (`Husary_Muallim_128kbps` with `Husary_128kbps` fallback, `Alafasy_128kbps`, `Abdul_Basit_Murattal_192kbps`). Zero `window.speechSynthesis` is used for Quranic verses.
+
+---
+
+## 4. Setup & Installation Steps
 
 ### Prerequisites
-- **Node.js** `v18+` (tested on `v24.19.0`) and **npm** `v9+`
-- Optional: A Google Gemini API key from [Google AI Studio](https://aistudio.google.com/)
+- **Node.js** `v18+` (tested on `v24.19.0`) and **npm**
+- **Google Chrome** or **Microsoft Edge** recommended (for `ar-SA` Web Speech API microphone comparison)
+- *(Optional)* A Google Gemini API key from [Google AI Studio](https://aistudio.google.com/)
 
 ### 1. Clone the Repository
 ```bash
@@ -79,25 +77,25 @@ cd nur-al-bayan
 npm install
 ```
 
-### 3. Configure Environment Variables (Optional)
-You can either add a `.env` file or enter your Gemini API key directly inside the app's **API Key** modal:
-
-**macOS / Linux:**
-```bash
-cp .env.example .env
-```
+### 3. Configure Environment Variables *(Optional)*
+You can either configure `.env` locally or paste a key inside the app's **API Key** modal (without a key, the built-in offline pedagogy engine handles tutoring automatically):
 
 **Windows PowerShell:**
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Edit `.env` and add your key (optional — the built-in offline Ustadh engine works out of the box):
+**macOS / Linux:**
+```bash
+cp .env.example .env
+```
+
+Set `VITE_GEMINI_API_KEY` inside `.env`:
 ```env
 VITE_GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
-### 4. Run the Development Server
+### 4. Start the Development Server
 **Windows PowerShell:**
 ```powershell
 cd "C:\path\to\nur-al-bayan"
@@ -113,7 +111,7 @@ Open the local URL printed in the terminal (default: `http://localhost:5173/`).
 
 ---
 
-## Build, Lint & Preview
+## 5. Build, Lint & Preview
 
 ```bash
 # Type-check and create production bundle in dist/
@@ -128,33 +126,33 @@ npm run preview
 
 ---
 
-## Project Structure
+## 6. Project Structure
 
 ```text
 nur-al-bayan/
-├── index.html                        # Google Fonts & document metadata
+├── index.html                        # Google Fonts (Scheherazade New, Amiri, Cormorant Garamond, Plus Jakarta Sans)
 ├── vercel.json                       # SPA rewrite rules for Vercel
 ├── .env.example                      # Optional VITE_GEMINI_API_KEY template
 ├── src/
-│   ├── App.tsx                       # Main state, tabs, drawers, progress tracking
-│   ├── index.css                     # Tazhib theme, fonts, glassmorphism styles
-│   ├── types/quran.ts                # TypeScript interfaces
+│   ├── App.tsx                       # Core state, tabs, drawers, and progress tracking
+│   ├── index.css                     # Tazhib styling, glassmorphism, and typography
+│   ├── types/quran.ts                # Shared TypeScript interfaces
 │   ├── utils/arabicAnalysis.ts       # Unicode harakah parser & Tajweed detector
 │   ├── data/
 │   │   ├── fallbackSurahs.ts         # Offline curated Surahs & Qari scholar config
-│   │   └── rootsAndQuizzes.ts        # Surah quizzes & trilateral Arabic roots
+│   │   └── rootsAndQuizzes.ts        # Surah mastery quizzes & trilateral Arabic roots
 │   ├── services/
 │   │   ├── quranApi.ts               # AlQuran.cloud fetcher & Qari MP3 URL builder
 │   │   └── aiTutor.ts                # Gemini 2.5 Flash + deterministic Ustadh fallback
 │   └── components/
 │       ├── Header.tsx                # Dual Cultural Pedagogy Switcher & navigation
-│       ├── TazhibBackground.tsx      # Girih SVG pattern & corner filigree
+│       ├── TazhibBackground.tsx      # Girih SVG watermark & gold corner filigree
 │       ├── AyahStudyCanvas.tsx       # Interactive Uthmani canvas & parallel layers
-│       ├── WordAnatomyDrawer.tsx     # Letter-by-letter harakah & Mistake Alerts
+│       ├── WordAnatomyDrawer.tsx     # Letter-by-letter harakah & Common Mistake Alerts
 │       ├── ScholarAudioStudio.tsx    # Qari MP3 player, loops, speed & Mic ASR
-│       ├── HifzStudio.tsx            # Masking studio, quizzes & mastery metrics
+│       ├── HifzStudio.tsx            # Masking studio, quizzes & mastery dashboard
 │       ├── AiTutorDrawer.tsx         # Contextual AI Ustadh / Qari chat drawer
-│       ├── TadabburJournal.tsx       # Verse-linked journal + Markdown export
+│       ├── TadabburJournal.tsx       # Verse-linked journal + Markdown export/print
 │       ├── RootExplorerDrawer.tsx    # Trilateral root browser
 │       └── ApiKeyModal.tsx           # Optional runtime Gemini API key modal
 └── README.md
@@ -162,10 +160,10 @@ nur-al-bayan/
 
 ---
 
-## Deploying to Vercel or Netlify
+## 7. Deployment (Vercel / Netlify)
 
-- **Vercel:** Import the GitHub repository in Vercel; Vite framework presets + `vercel.json` SPA rewrites work automatically. Optionally set `VITE_GEMINI_API_KEY` in Environment Variables.
-- **Netlify:** Build command `npm run build`, publish directory `dist`.
+- **Vercel:** Import `Khaloud-AI09/nur-al-bayan` in Vercel (`vercel.json` handles SPA routing automatically). Optionally add `VITE_GEMINI_API_KEY` under Project Environment Variables.
+- **Netlify:** Set build command to `npm run build` and publish directory to `dist`.
 
 ---
 
